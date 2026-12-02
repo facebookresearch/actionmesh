@@ -1,12 +1,3 @@
-INSTRUCTIONS FOR USE  - NOT FOR INCLUSION IN REPO
-This license should not be modified.  If you wish to change terms in the license (e.g., remove the noncommercial provision), please work with your product counsel to determine whether a bespoke, model-specific license is appropriate.  Any modified version of this license should have a distinct license name to avoid confusion.
-Confirm with your product counsel (i.e., the legal POC assigned to your RR/OS review) that this license is appropriate for your use-case. This license should be applied where a FAIR team seeks to release a generative  model (including Llama derivatives) or model that otherwise requires more robust terms and an AUP (per case-by-case assessment from PXFN).
-Before the license goes live, please add the responsible STOs to the “List of Projects” tab in the FAIR License Tracker.  Note, to the extent there is a report of a violation of the FAIR License AUP, the STOs responsible for the model release will be responsible for any required investigation or action.
-Update the “Last Updated” date with the date of the model release.
-*Any release of data, code, or model weights requires documented legal approval.
-
-* * *
-
 FAIR Noncommercial Research License
 v1 Last Updated: August 18, 2025
 
