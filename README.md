@@ -1,3 +1,6 @@
+> [!TIP]
+> **ActionMeshV2 is out!** Animate meshes and 3D Gaussians from long videos: [facebookresearch/ActionMeshV2](https://github.com/facebookresearch/ActionMeshV2)
+
 <div align="center">
 
 <h1>🎬 ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion</h1>
